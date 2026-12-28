@@ -7,17 +7,16 @@ An interactive, 12-page **Power BI** dashboard built on the **CIA World Factbook
 ## 🖼️ Dashboard Preview
 
 ### Cover Page
-![Cover Page](Screenshot%20(656).png)
+![Cover Page](screenshots/01-cover.png)
 
 ### Executive Overview
-![Executive Overview](Screenshot%20(684).png)
+![Executive Overview](screenshots/02-executive-overview.png)
 
 ### GDP Overview
-![GDP Overview](Screenshot%20(658).png)
+![GDP Overview](screenshots/03-gdp-overview.png)
 
 ### Trade Overview
-![Trade Overview](Screenshot%20(660).png)
-
+![Trade Overview](screenshots/04-trade-overview.png)
 ---
 
 ## 📊 Executive Snapshot (Key KPIs)
