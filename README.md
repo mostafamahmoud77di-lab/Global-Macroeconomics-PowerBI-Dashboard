@@ -25,7 +25,7 @@ An interactive, 12-page **Power BI** dashboard built on the **CIA World Factbook
 - **Total Global GDP:** $55.6T
 - **Total Global Population:** 6.45B
 - **Total Global Exports:** $8.820T | **Total Imports:** $8.819T
-- **Average Life Expectancy:** 58.20 years *(simple unweighted average across countries in dataset)*
+- **Average Life Expectancy:** 67.60 years *(excluding zero/blank entries via DAX)*
 - **Total External Debt:** $12.70T | **Total Reserves:** $3.82T
 - **Total Military Spend:** $881.25B
 
@@ -59,9 +59,9 @@ An interactive, 12-page **Power BI** dashboard built on the **CIA World Factbook
 ---
 
 ## 🧹 Data Preparation & Modeling
-- **Data Cleaning:** Standardized country names, handled missing/blank values across economic indicators, and formatted currencies, percentages, and units.
+- **Data Cleaning:** Standardized country names, handled missing/zero values across economic and health indicators, and formatted currencies, percentages, and units.
 - **Data Modeling:** Built a clean **relational model** connecting `Fact_table` and `Energy_Flow`, with a dedicated **`Dax`** measures table to organize all calculations.
-- **DAX & Calculations:** Created custom measures for KPI cards, rankings, cumulative shares, coverage ratios, trade balance, and dynamic conditional formatting.
+- **DAX & Calculations:** Created custom measures for KPI cards (including filtered averages excluding zeros), rankings, cumulative shares, coverage ratios, trade balance, and dynamic conditional formatting.
 
 ---
 
