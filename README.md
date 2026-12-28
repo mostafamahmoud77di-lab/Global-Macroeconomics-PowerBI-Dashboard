@@ -10,7 +10,7 @@ An interactive, 12-page **Power BI** dashboard built on the **CIA World Factbook
 ![Cover Page](Screenshot%20(656).png)
 
 ### Executive Overview
-![Executive Overview](Screenshot%20(657).png)
+![Executive Overview](Screenshot%20(684).png)
 
 ### GDP Overview
 ![GDP Overview](Screenshot%20(658).png)
@@ -77,7 +77,7 @@ An interactive, 12-page **Power BI** dashboard built on the **CIA World Factbook
 - `Global analysis project.pbix` — Complete 12-page Power BI report file
 - `Country Data Comparison.csv` — Primary macroeconomic & demographic dataset
 - `Country_Region.csv` — Country-to-region mapping lookup table
-- `Screenshot (656).png` to `Screenshot (667).png` — Full set of dashboard page screenshots
+- `Screenshot (656).png`, `Screenshot (684).png`, `Screenshot (658).png` to `Screenshot (667).png` — Full set of dashboard page screenshots
 
 ---
 
